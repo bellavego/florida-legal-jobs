@@ -6,13 +6,15 @@ Every open legal role in Florida: paralegal, legal assistant, law clerk and atto
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morgan and Morgan (68), Cole Scott Kissane (21), Quintairos Prieto (16), Marshall Dennehey (16), Lewis Brisbois (12), Greenberg Traurig (11), Farah and Farah (10), Dean Mead (7)
+**Most openings right now:** Morgan and Morgan (66), Cole Scott Kissane (21), Quintairos Prieto (17), Marshall Dennehey (16), Lewis Brisbois (12), Greenberg Traurig (11), Farah and Farah (9), Dean Mead (7)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
+| [Boyd and Jenerette](https://www.bellavego.com/firms/boyd-and-jenerette?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Construction Legal Assistant | Jacksonville | 0-2 yrs | 2026-12-18 |
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate (Litigation - Miami) | Miami | 2+ yrs | 2026-12-18 |
+| [Lowndes](https://www.bellavego.com/firms/lowndes?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Tax Associate | Orlando | 2+ yrs | 2026-12-18 |
 | [Rubenstein Law](https://www.bellavego.com/firms/rubenstein-law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Attorney | Orlando | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney | Orlando | 2+ yrs | 2026-12-17 |
@@ -20,24 +22,24 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney | Orlando | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Attorney | Fort Lauderdale | 0-2 yrs | 2026-12-17 |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Tampa | 0-2 yrs | 2026-12-17 |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Miami | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Orlando | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Miami | 0-2 yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Miami | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Pensacola | 0-2 yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Tampa | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Medical Malpractice Associate Attorney | Orlando | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Nurse Paralegal | Orlando | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal | Orlando | 0-2 yrs | 2026-12-17 |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal | Orlando | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal | Miami | 0-2 yrs | 2026-12-17 |
-| [Farah and Farah](https://www.bellavego.com/firms/farah-and-farah?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Jacksonville Beach | 0-2 yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal | Orlando | 0-2 yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Summer Law Clerk Program | West Palm Beach | 0-2 yrs | 2026-12-17 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Naples | 2+ yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Medical Malpractice Attorney | West Palm Beach | 5+ yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Medical Malpractice Attorney | West Palm Beach | 5+ yrs | 2026-12-16 |
 | [GrayRobinson](https://www.bellavego.com/firms/grayrobinson?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant - Litigation | Jacksonville | 10+ yrs | 2026-12-16 |
 | [Farah and Farah](https://www.bellavego.com/firms/farah-and-farah?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Pre-Suit Attorney | Yulee | 0-2 yrs | 2026-12-16 |
-| Lowndes | Commercial Real Estate Paralegal | Melbourne | 0-2 yrs | 2026-12-16 |
-| Lowndes | Commercial Real Estate Paralegal | Vero Beach | 0-2 yrs | 2026-12-16 |
+| [Lowndes](https://www.bellavego.com/firms/lowndes?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Commercial Real Estate Paralegal | Melbourne | 0-2 yrs | 2026-12-16 |
+| [Lowndes](https://www.bellavego.com/firms/lowndes?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Commercial Real Estate Paralegal | Vero Beach | 0-2 yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager | Jacksonville | 2+ yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Assistant | Jacksonville | 2+ yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Mass Tort Litigation Attorney | Tampa | 2+ yrs | 2026-12-15 |
@@ -90,6 +92,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Assistant | Orlando | 2+ yrs | 2026-12-10 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Assistant | Miami | 2+ yrs | 2026-12-10 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Vendor Management Senior Specialist II - Probate Team | Heathrow | 3+ yrs | 2026-12-10 |
+| [Holland and Knight](https://www.bellavego.com/firms/holland-and-knight?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal - Real Estate | Miami | 5+ yrs | 2026-12-09 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager | Hudson | 2+ yrs | 2026-12-09 |
 | [GrayRobinson](https://www.bellavego.com/firms/grayrobinson?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant - Litigation | Boca Raton | 10+ yrs | 2026-12-09 |
 | [Lydecker](https://www.bellavego.com/firms/lydecker?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney - Third Party | Miami | 2+ yrs | 2026-12-09 |
@@ -97,7 +100,6 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Dean Mead](https://www.bellavego.com/firms/dean-mead?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Associate Attorney | Orlando | 2+ yrs | 2026-12-09 |
 | [Dean Mead](https://www.bellavego.com/firms/dean-mead?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Associate Attorney | Fort Pierce | 2+ yrs | 2026-12-09 |
 | [Dean Mead](https://www.bellavego.com/firms/dean-mead?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Paralegal | Orlando | 0-2 yrs | 2026-12-09 |
-| [Holland and Knight](https://www.bellavego.com/firms/holland-and-knight?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal - Real Estate | Miami | 5+ yrs | 2026-12-09 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Civil Litigation Attorneys | Tampa | 3+ yrs | 2026-12-09 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Tampa | 3+ yrs | 2026-12-09 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Miami | 5+ yrs | 2026-12-09 |
@@ -108,6 +110,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | IP Docketing Supervisor | West Palm Beach | 0-2 yrs | 2026-12-08 |
 | [Dean Mead](https://www.bellavego.com/firms/dean-mead?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Paralegal | Viera | 0-2 yrs | 2026-12-08 |
 | [Dean Mead](https://www.bellavego.com/firms/dean-mead?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Commercial Real Estate Legal Assistant | Viera | 0-2 yrs | 2026-12-08 |
+| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Public Finance Associate (Junior) - MIA | Miami | 2+ yrs | 2026-12-07 |
+| [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Sr. Analyst AML-Financial Intelligence Unit (FIU) Transaction Monitoring | Saint Petersburg | 3+ yrs | 2026-12-07 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Employment Law Litigation Paralegal | Fort Lauderdale | 2+ yrs | 2026-12-07 |
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Paralegal | Orlando | 0-2 yrs | 2026-12-07 |
 | [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Construction Defect Litigation Attorney - 5-10 Yrs Experience - Jacksonville, FL | Jacksonville | 0-2 yrs | 2026-12-07 |
@@ -117,10 +121,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney - Jacksonville, FL | Jacksonville | 0-2 yrs | 2026-12-07 |
 | [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers’ Compensation Attorney - Ft. Lauderdale, FL; Orlando, FL | Ft. Lauderdale | 0-2 yrs | 2026-12-07 |
 | [Lydecker](https://www.bellavego.com/firms/lydecker?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney - Labor and Employment | Miami | 2+ yrs | 2026-12-07 |
-| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Public Finance Associate (Junior) - MIA | Miami | 2+ yrs | 2026-12-07 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Corprate Legal Support Specialist | Fort Lauderdale | 2+ yrs | 2026-12-07 |
 | [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Compliance Manager- RJ Bank | Saint Petersburg | 6+ yrs | 2026-12-07 |
-| [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Sr. Analyst AML-Financial Intelligence Unit (FIU) Transaction Monitoring | Saint Petersburg | 3+ yrs | 2026-12-07 |
 | [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Manager, Financial Crimes Analytics | Saint Petersburg +more | 0-2 yrs | 2026-12-07 |
 | [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Senior Analyst, AML FCM Client Intelligence Unit | Saint Petersburg | 3+ yrs | 2026-12-07 |
 | [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | U.S. Privacy Program, Compliance Specialist | Saint Petersburg | 6+ yrs | 2026-12-07 |
@@ -147,20 +149,20 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Cole Scott Kissane](https://www.bellavego.com/firms/cole-scott-kissane?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Construction Litigation Attorney | Tampa | 0-2 yrs | 2026-12-04 |
 | [Cole Scott Kissane](https://www.bellavego.com/firms/cole-scott-kissane?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | General Liability Attorney | Bonita Springs | 0-2 yrs | 2026-12-04 |
 | [Farah and Farah](https://www.bellavego.com/firms/farah-and-farah?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal | Orlando | 0-2 yrs | 2026-12-04 |
-| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Administrative Coordinator - Labor & Employment | Miami | 0-2 yrs | 2026-12-03 |
 | [Kubicki Draper](https://www.bellavego.com/firms/kubicki-draper?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant | Jacksonville | 0-2 yrs | 2026-12-03 |
 | [Kubicki Draper](https://www.bellavego.com/firms/kubicki-draper?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Associate Attorney | Jacksonville | 2+ yrs | 2026-12-03 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager | Fort Lauderdale | 2+ yrs | 2026-12-03 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Presuit Secretary (Entry Level) | Fort Lauderdale | 0-2 yrs | 2026-12-03 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Presuit Secretary (Entry Level) | Fort Myers | 0-2 yrs | 2026-12-03 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Presuit Secretary (Entry Level) | Miami | 0-2 yrs | 2026-12-03 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Presuit Secretary (Entry Level) | Fort Myers | 0-2 yrs | 2026-12-03 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Presuit Secretary (Entry Level) | Fort Lauderdale | 0-2 yrs | 2026-12-03 |
 | [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Support Specialist I - 3+ Yrs Experience - Ft. Lauderdale, FL | Ft. Lauderdale | 0-2 yrs | 2026-12-03 |
 | [Farah and Farah](https://www.bellavego.com/firms/farah-and-farah?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Assistant | Yulee | 0-2 yrs | 2026-12-03 |
+| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Administrative Coordinator - Labor & Employment | Miami | 0-2 yrs | 2026-12-02 |
+| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Construction Associate (Mid-Level) - MIA | Miami | 2+ yrs | 2026-12-02 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Personal Injury Associate Attorney | Tallahassee | 1+ yr | 2026-12-02 |
 | [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Experienced Paralegal - Litigation / Casualty Defense - Jacksonville, Florida / Hybrid Sch | Jacksonville | 0-2 yrs | 2026-12-02 |
 | [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Support Specialist - 1+ Yrs Experience - Jacksonville, FL | Jacksonville | 0-2 yrs | 2026-12-02 |
 | [Boyd and Jenerette](https://www.bellavego.com/firms/boyd-and-jenerette?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Jacksonville | 0-2 yrs | 2026-12-02 |
-| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Construction Associate (Mid-Level) - MIA | Miami | 2+ yrs | 2026-12-02 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | 2028 Summer Associate - 2L (Class of 2029) - WPB | West Palm Beach | 2L | 2026-12-02 |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Applications Senior Technical Specialist - Assistant Vice President | Tampa Florida United States | 5+ yrs | 2026-12-02 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Employment Law Investigator | Fort Lauderdale +more | 0-2 yrs | 2026-12-01 |
@@ -186,8 +188,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager | Pensacola | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager | Orlando | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager in Training | Tallahassee | 1+ yr | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager in Training | Tampa | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager in Training | Panama City | 1+ yr | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager in Training | Tampa | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Class Action Associate Attorney | Jacksonville +more | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Compliance Specialist | Longwood | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Fire Injury Pre-Suit Attorney | Orlando +more | 1+ yr | 2026-11-25 |
@@ -197,28 +199,26 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Attorney | Miami | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | West Palm Beach | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Miami | 2+ yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Miami | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal - Mass Tort | Tampa | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Maritime Case Manager | Miami | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Maritime Litigation Attorney | Miami | 4+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Medical Malpractice Attorney | Jacksonville | 5+ yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Nursing Home Litigation Attorney | Fort Lauderdale +more | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Nursing Home Litigation Attorney | Tampa | 4+ yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Nursing Home Litigation Attorney | Fort Lauderdale +more | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Personal Injury Associate Attorney | Jacksonville | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Personal Injury Litigation Attorney | Tallahassee | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Personal Injury Pre Suit Attorney | Palm Harbor | 1+ yr | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Presuit Secretary (Entry Level) | Orlando | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Seeking a Maritime Paralegal | Miami | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Seeking a Medical Malpractice Case Manager | Orlando | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Social Security Disability Attorney | Jacksonville +more | 0-2 yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Trial Attorney | Miami | 3+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Trial Attorney | Fort Lauderdale +more | 3+ yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Trial Attorney | Miami | 3+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers Compensation Associate Attorney | Naples | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers Compensation Attorney | Pensacola | 1+ yr | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers Compensation Attorney | Pensacola | 1+ yr | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney | Tampa | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney | Fort Myers | 3+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney | Daytona Beach +more | 0-2 yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney | Tampa | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney | Tallahassee | 3+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Workers' Compensation Attorney | Daytona Beach +more | 0-2 yrs | 2026-11-25 |
 | [Dean Mead](https://www.bellavego.com/firms/dean-mead?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Assistant (Replevin & Foreclosure) | Orlando | 0-2 yrs | 2026-11-24 |
