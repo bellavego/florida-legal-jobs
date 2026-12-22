@@ -1,16 +1,16 @@
 # Florida Legal Jobs
 
-**262 open roles at 51 employers** · updated December 21, 2026
+**266 open roles at 52 employers** · updated December 21, 2026
 
 Every open legal role in Florida: paralegal, legal assistant, law clerk and attorney positions at Florida law firms and legal aid offices in Orlando, Tampa, Miami, Jacksonville and Fort Lauderdale.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morgan and Morgan (65), Cole Scott Kissane (20), Beacon Hill Staffing Group (via Beacon Hill Staffing) (17), Quintairos Prieto (17), Greenberg Traurig (15), Marshall Dennehey (14), Lewis Brisbois (12), Farah and Farah (9)
+**Most openings right now:** Morgan and Morgan (65), Beacon Hill Staffing Group (via Beacon Hill Staffing) (20), Cole Scott Kissane (20), Quintairos Prieto (17), Greenberg Traurig (15), Marshall Dennehey (14), Lewis Brisbois (12), Farah and Farah (9)
 
-**9 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs).
+**13 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs).
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs).
 
@@ -26,6 +26,10 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | *Members only* | Paralegal | Tallahassee | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | *Members only* | Foreclosure Paralegal | Fort Lauderdale | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | *Members only* | Litigation Paralegal | Fort Lauderdale | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| *Members only* | Leasing Compliance Manager | Jacksonville | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| *Members only* | Probate Paralegal | Boca Raton | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| *Members only* | Litigation Paralegal | West Palm Beach | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| *Members only* | Commercial Litigation Paralegal | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | *Members only* | Sr. Trial Attorney - Insurance Defense | Florida - Tampa | 8+ yrs | 2026-12-19 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Innovation Attorney | Miami +more | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-innovation-attorney-492bb11?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Real Estate Legal Support Specialist | Fort Lauderdale | 5+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-real-estate-legal-support-specialist-c7baa17?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
@@ -33,8 +37,8 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Deutsche Bank](https://www.bellavego.com/firms/deutsche-bank?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Corporate Bank Senior Counsel - Vice President | Jacksonville +more | 5+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/deutsche-bank-corporate-bank-senior-counsel-vice-president-13698c7?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | Carrier | Senior Manager, Corporate Counsel | CAF77: CCS - CIB | 5+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/carrier-senior-manager-corporate-counsel-528bd00?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Boyd and Jenerette](https://www.bellavego.com/firms/boyd-and-jenerette?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Construction Legal Assistant | Jacksonville | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/boyd-and-jenerette-construction-legal-assistant-233f049?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
-| Rumberger Kirk | Litigation Paralegal - Commercial | Miami | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
-| Rumberger Kirk | Legal Secretary | Tampa | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-legal-secretary-9a280cd?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| [Rumberger Kirk](https://www.bellavego.com/firms/rumberger-kirk?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal - Commercial | Miami | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| [Rumberger Kirk](https://www.bellavego.com/firms/rumberger-kirk?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Secretary | Tampa | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-legal-secretary-9a280cd?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Lowndes](https://www.bellavego.com/firms/lowndes?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Tax Associate | Orlando | 2+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/lowndes-tax-associate-f38cf24?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Legal Support Specialist | Tampa | 3+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-legal-support-specialist-a5da32e?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [BNY](https://www.bellavego.com/firms/bny?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Specialist, Anti Money Laundering/Prevention/KYC | Lake Mary | 0-2 yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/bny-specialist-anti-money-laundering-prevention-kyc-359506e?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
@@ -159,7 +163,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Lydecker](https://www.bellavego.com/firms/lydecker?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Associate Attorney - Labor and Employment | Miami | 2+ yrs | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/lydecker-associate-attorney-labor-and-employment-d1638a2?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Miami | 3+ yrs | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-paralegal-d8506f6?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Paralegal - Family Law | Coral Gables | 1+ yr | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-paralegal-family-law-56f7214?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
-| Keller Postman | Case Manager | Lake Mary | 0-2 yrs | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/keller-postman-case-manager-1b73bac?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| [Keller Postman](https://www.bellavego.com/firms/keller-postman?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Case Manager | Lake Mary | 0-2 yrs | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/keller-postman-case-manager-1b73bac?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Cole Scott Kissane](https://www.bellavego.com/firms/cole-scott-kissane?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Community Association Law Attorney | West Palm Beach | 0-2 yrs | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/cole-scott-kissane-community-association-law-attorney-1171209?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Cole Scott Kissane](https://www.bellavego.com/firms/cole-scott-kissane?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Commercial Litigation Attorney | West Palm Beach | 0-2 yrs | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/cole-scott-kissane-commercial-litigation-attorney-3633239?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Cole Scott Kissane](https://www.bellavego.com/firms/cole-scott-kissane?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | General Liability Attorney | West Palm Beach | 0-2 yrs | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/cole-scott-kissane-general-liability-attorney-28956bb?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
@@ -273,7 +277,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Miami | 5+ yrs | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-paralegal-1415a09?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Trust & Estates Paralegal | Boca Raton | 0-2 yrs | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-trust-estates-paralegal-30fa134?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Litigation Paralegal | Orlando | 5+ yrs | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-paralegal-d4900ca?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
-| [First American](https://www.bellavego.com/firms/first-american/2027-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Graduate Intern- Commercial Title Underwriting (Summer 2027) | 255 S Orange Ave | 2027 Summer Intern | 2026-11-21 | [Apply](https://www.bellavego.com/jobs/first-american-graduate-intern-commercial-title-underwriting-summer-2027-d6aaa8f?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
+| [First American](https://www.bellavego.com/firms/first-american/2027-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | Graduate Intern- Commercial Title Underwriting (Summer 2027) | 255 S Orange Ave | 2027 Summer Intern | 2026-11-22 | [Apply](https://www.bellavego.com/jobs/first-american-graduate-intern-commercial-title-underwriting-summer-2027-d6aaa8f?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Katten](https://www.bellavego.com/firms/katten/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | 2027 1L/2028 2L Transactional Summer Associate (Miami) | Miami | 1L | 2026-11-09 | [Apply](https://www.bellavego.com/jobs/katten-2027-1l-2028-2l-transactional-summer-associate-miami-2c7e58f?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Quinn Emanuel](https://www.bellavego.com/firms/quinn-emanuel/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | 2028 Miami Summer Associate | Miami | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/quinn-emanuel-2028-miami-summer-associate-4364aaa?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
 | [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) | 2027 Fort Lauderdale 1L Summer Associate | Fort Lauderdale | 1L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/baker-donelson-2027-fort-lauderdale-1l-summer-associate-40e18f4?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs) |
@@ -283,7 +287,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -324,6 +328,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [Miami Law Jobs](../../../miami-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs). Spotted a wrong tag? Open an issue.
