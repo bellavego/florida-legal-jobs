@@ -1,6 +1,6 @@
 # Florida Legal Jobs
 
-**232 open roles at 46 employers** · updated December 22, 2026
+**232 open roles at 46 employers** · updated December 23, 2026
 
 Every open legal role in Florida: paralegal, legal assistant, law clerk and attorney positions at Florida law firms and legal aid offices in Orlando, Tampa, Miami, Jacksonville and Fort Lauderdale.
 
