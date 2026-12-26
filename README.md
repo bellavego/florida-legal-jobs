@@ -5,14 +5,14 @@ Legal roles in Florida: paralegal, legal assistant, law clerk and attorney posit
 **How to open a role**
 
 1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 9 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-trial), card needed, then $17 a month.
+2. A role is free for everyone once it is three days old. 10 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-trial), card needed, then $17 a month.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**256 open postings from 55 employers on our board** (205 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.search)
+**257 open postings from 56 employers on our board** (206 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.search)
 
 **Employers with the most open roles:** Morgan and Morgan (35), Marshall Dennehey (19), Greenberg Traurig (14), Williams Parker (11), Lewis Brisbois (9), Farah and Farah (7). 23 postings state pay.
 
-Jump to: [New in the last 3 days (9)](#new-in-the-last-3-days-9)
+Jump to: [New in the last 3 days (10)](#new-in-the-last-3-days-10)
 
 ## Open now
 
@@ -215,12 +215,13 @@ Jump to: [New in the last 3 days (9)](#new-in-the-last-3-days-9)
 | [Hunton](https://www.bellavego.com/firms/hunton/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.firm) | [2027 1L Summer Associate - Miami](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-miami-d64c457?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.role) | Miami, FL | 1L | $235K | Oct 30 | [Apply](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-miami-d64c457?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.apply) |
 | [Armstrong Teasdale](https://www.bellavego.com/firms/armstrong-teasdale/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.firm) | [Summer Program - 1L Summer Associate (Miami)](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-summer-associate-miami-deb721e?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.role) | Miami, FL | 1L |  | Sep 24 | [Apply](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-summer-associate-miami-deb721e?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.apply) |
 
-## New in the last 3 days (9)
+## New in the last 3 days (10)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
+| Summer 2027 Judicial Intern, Judge Barksdale | Jacksonville, FL | Summer 2027 | [Opens Dec 29](https://www.bellavego.com/internships/2027-summer/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=15c9afd&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Assistant Public Defender for 2027 | West Palm Beach, FL | Class of 2027 | [Opens Dec 27](https://www.bellavego.com/internships/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=2415fbc&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Certified Legal Intern: ACADEMIC YR 2026-2027 | West Palm Beach, FL | Internship | [Opens Dec 27](https://www.bellavego.com/law/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=c1fecc2&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Director of Finance | West Palm Beach, FL | 8+ yrs (est.) | [Opens Dec 27](https://www.bellavego.com/law/experienced/criminal-public-defense?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=367e3c9&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
