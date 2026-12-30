@@ -2,7 +2,7 @@
 
 Legal roles in Florida: paralegal, legal assistant, law clerk and attorney positions at Florida law firms and legal aid offices in Orlando, Tampa, Miami, Jacksonville and Fort Lauderdale.
 
-**218 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
+**218 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
 
 Jump to: [New in the last 3 days (11)](#new-in-the-last-3-days-11)
 
