@@ -2,17 +2,27 @@
 
 Legal roles in Florida: paralegal, legal assistant, law clerk and attorney positions at Florida law firms and legal aid offices in Orlando, Tampa, Miami, Jacksonville and Fort Lauderdale.
 
-**How to open a role**
+**219 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 8 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [New in the last 3 days (8)](#new-in-the-last-3-days-8)
 
-**279 open postings from 66 employers on our board** (227 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.search)
+**Newest free jobs**
+
+- [Summer 2027 Judicial Intern, Judge Barksdale](https://www.bellavego.com/jobs/us-district-court-middle-district-of-flo-summer-2027-judicial-intern-judge-barksdale-15c9afd?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · US District Court, Middle District of Florida · Jacksonville, FL · posted Dec 26
+- [Assistant Public Defender for 2027](https://www.bellavego.com/jobs/palm-beach-county-public-defender-assistant-public-defender-for-2027-2415fbc?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Palm Beach County Public Defender · West Palm Beach, FL · posted Dec 24
+- [Associate Attorney (Litigation 4-7 years)](https://www.bellavego.com/jobs/bowman-and-brooke-associate-attorney-litigation-4-7-years-b062ef3?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Bowman and Brooke · Lake Mary, FL · posted Dec 24
+- [Innovation Attorney - Labor and Employment](https://www.bellavego.com/jobs/greenberg-traurig-innovation-attorney-labor-and-employment-f236ad5?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Greenberg Traurig · Miramar, FL +11 · posted Dec 24
+- [Legal Counsel, Enterprise Risk](https://www.bellavego.com/jobs/lennar-legal-counsel-enterprise-risk-1d21fcd?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Lennar · Miami, FL · posted Dec 23
+
+**Members can open 8 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-new) or [the titles below](#new-in-the-last-3-days-8). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+
+**279 open postings from 66 employers on our board** (227 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan and Morgan (35), Marshall Dennehey (19), Greenberg Traurig (18), Williams Parker (11), Lewis Brisbois (9), Quintairos Prieto (9). 28 postings state pay.
 
-Jump to: [New in the last 3 days (8)](#new-in-the-last-3-days-8)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/florida-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
 ## Open now
 
