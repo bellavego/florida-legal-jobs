@@ -2,21 +2,19 @@
 
 Legal roles in Florida: paralegal, legal assistant, law clerk and attorney positions at Florida law firms and legal aid offices in Orlando, Tampa, Miami, Jacksonville and Fort Lauderdale.
 
-**217 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
+**217 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [New in the last 3 days (11)](#new-in-the-last-3-days-11)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 11 newest roles here now ([titles](#new-in-the-last-3-days-11)).
 
 **Newest free jobs**
 
 - [Assistant General Counsel - Subpoena Escalation Team - Vice President](https://www.bellavego.com/jobs/jpmorgan-chase-assistant-general-counsel-subpoena-escalation-team-vice-president-90c8ad0?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · JPMorgan Chase · Tampa, FL · posted Dec 28
-- [Senior Paralegal](https://www.bellavego.com/jobs/keller-postman-senior-paralegal-1208aca?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Keller Postman · Coral Gables, FL +1 · posted Dec 28
+- [Senior Paralegal](https://www.bellavego.com/jobs/keller-postman-senior-paralegal-1208aca?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Keller Postman · Coral Gables, FL +1 · $114K-$187K a year · posted Dec 28
 - [Summer 2027 Judicial Intern, Judge Barksdale](https://www.bellavego.com/jobs/us-district-court-middle-district-of-flo-summer-2027-judicial-intern-judge-barksdale-15c9afd?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · US District Court, Middle District of Florida · Jacksonville, FL · posted Dec 26
 - [Assistant Public Defender for 2027](https://www.bellavego.com/jobs/palm-beach-county-public-defender-assistant-public-defender-for-2027-2415fbc?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Palm Beach County Public Defender · West Palm Beach, FL · posted Dec 24
-- [Associate Attorney (Litigation 4-7 years)](https://www.bellavego.com/jobs/bowman-and-brooke-associate-attorney-litigation-4-7-years-b062ef3?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Bowman and Brooke · Lake Mary, FL · posted Dec 24
+- [Associate Attorney (Litigation 4-7 years)](https://www.bellavego.com/jobs/bowman-and-brooke-associate-attorney-litigation-4-7-years-b062ef3?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Bowman and Brooke · Lake Mary, FL · $168K-$195K a year · posted Dec 24
 
-**A free account opens 11 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-new) or [the titles below](#new-in-the-last-3-days-11). Sign in with Google, no card.
+Jump to: [New in the last 3 days (11)](#new-in-the-last-3-days-11)
 
 **Closest lists:** [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
@@ -24,7 +22,7 @@ Jump to: [New in the last 3 days (11)](#new-in-the-last-3-days-11)
 
 **Employers with the most open roles:** Morgan and Morgan (34), Marshall Dennehey (19), Greenberg Traurig (18), Williams Parker (11), Quintairos Prieto (10), Lewis Brisbois (9). 35 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/florida-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/florida-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Open now
 
@@ -297,4 +295,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/florida-legal-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/florida-legal-jobs/issues/new).
