@@ -4,7 +4,7 @@ Legal roles in Florida: paralegal, legal assistant, law clerk and attorney posit
 
 **217 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 11 newest roles here now ([titles](#new-in-the-last-3-days-11)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 10 newest roles here now ([titles](#new-in-the-last-3-days-10)).
 
 **Newest free jobs**
 
@@ -14,11 +14,11 @@ Legal roles in Florida: paralegal, legal assistant, law clerk and attorney posit
 - [Assistant Public Defender for 2027](https://www.bellavego.com/jobs/palm-beach-county-public-defender-assistant-public-defender-for-2027-2415fbc?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Palm Beach County Public Defender · West Palm Beach, FL · posted Dec 24
 - [Associate Attorney (Litigation 4-7 years)](https://www.bellavego.com/jobs/bowman-and-brooke-associate-attorney-litigation-4-7-years-b062ef3?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-free) · Bowman and Brooke · Lake Mary, FL · $168K-$195K a year · posted Dec 24
 
-Jump to: [New in the last 3 days (11)](#new-in-the-last-3-days-11)
+Jump to: [New in the last 3 days (10)](#new-in-the-last-3-days-10)
 
 **Closest lists:** [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
-**280 open postings from 67 employers on our board** (228 different jobs; some are posted once per office).
+**280 open postings from 67 employers on our board** (227 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan and Morgan (34), Marshall Dennehey (19), Greenberg Traurig (18), Williams Parker (11), Quintairos Prieto (10), Lewis Brisbois (9). 35 postings state pay.
 
@@ -246,7 +246,7 @@ Jump to: [New in the last 3 days (11)](#new-in-the-last-3-days-11)
 | [Armstrong Teasdale](https://www.bellavego.com/firms/armstrong-teasdale/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.firm) | [Summer Program - 1L Summer Associate (Miami)](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-summer-associate-miami-deb721e?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.role) | Miami, FL | 1L |  | Sep 24 | [Apply](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-summer-associate-miami-deb721e?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.apply) |
 | [Konare Law](https://www.bellavego.com/firms/konare-law/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.firm) | [2027 Summer Associate](https://www.bellavego.com/jobs/konare-law-2027-summer-associate-e1a0428?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.role) | Coral Gables, FL | 1L |  | Aug 7 | [Apply](https://www.bellavego.com/jobs/konare-law-2027-summer-associate-e1a0428?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.apply) |
 
-## New in the last 3 days (11)
+## New in the last 3 days (10)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.new-trial) with a Google account, no card.
 
@@ -254,7 +254,6 @@ These are the newest roles on our board. The employer shows here on the date giv
 |---|---|---|---|
 | Senior Trial Attorney | Fort Lauderdale, FL | 7+ yrs | [Opens Jan 3](https://www.bellavego.com/law/experienced/plaintiff-side-contingency?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=f460384&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Litigation Paralegal - Medical Malpractice | Tampa, FL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=904dfe0&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
-| Litigation Paralegal | Orlando, FL | 2+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=29f0ed2&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Seeking a Civil Litigation Paralegal | Orlando, FL | 2+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=fe10550&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Trademark Paralegal | Miami, FL +9 | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=4f3f1a1&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Associate Attorney - Family Law & Criminal Defense | Lakeland, FL | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/criminal-public-defense?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=841af8c&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
