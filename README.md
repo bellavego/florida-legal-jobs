@@ -2,7 +2,7 @@
 
 Legal roles in Florida: paralegal, legal assistant, law clerk and attorney positions at Florida law firms and legal aid offices in Orlando, Tampa, Miami, Jacksonville and Fort Lauderdale.
 
-**217 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
+**217 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/florida?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 10 newest roles here now ([titles](#new-in-the-last-3-days-10)).
 
@@ -17,12 +17,6 @@ Legal roles in Florida: paralegal, legal assistant, law clerk and attorney posit
 Jump to: [New in the last 3 days (10)](#new-in-the-last-3-days-10)
 
 **Closest lists:** [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
-
-**280 open postings from 67 employers on our board** (227 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan and Morgan (34), Marshall Dennehey (19), Greenberg Traurig (18), Williams Parker (11), Quintairos Prieto (10), Lewis Brisbois (9). 35 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/florida-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Open now
 
@@ -262,6 +256,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | 1L 2027 Summer Associate | Jacksonville, FL | 1L | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Experienced Litigation Paralegal | Tampa, FL | 2+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=9a455fd&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
 | Experienced Paralegal - Litigation / Casualty Defense - Orlando, Florida / Hybrid Schedule | Orlando, FL | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=7d237c6&utm_source=github&utm_medium=list&utm_campaign=florida-legal-jobs&utm_content=florida-legal-jobs.locked-trial) |
+
+## This list in numbers
+
+**280 open postings from 67 employers on our board** (227 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan and Morgan (34), Marshall Dennehey (19), Greenberg Traurig (18), Williams Parker (11), Quintairos Prieto (10), Lewis Brisbois (9). 35 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/florida-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
